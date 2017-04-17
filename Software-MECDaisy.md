@@ -1,0 +1,1 @@
+O MECDaisy é um software que permite a leitura( por meio de áudio) de livros no formato Daisy. 
