@@ -1,4 +1,4 @@
-O ChromeVox é um software de leitura de tela usado por deficientes visuais afim de ajuda-los a ter a capacidade de entender tudo oque está na tela de uma forma simples e acertiva, após algumas pesquisas sobre o software aprendi que ele foi criado com base em linguagens web, tais como HTML 5, CSS e Javascript, sendo assim uma extensão leve e muito fácil de ser interpretada pelo navegador.
+O ChromeVox é um software de leitura de tela usado por deficientes visuais afim de ajuda-los a ter a capacidade de entender tudo oque está na tela de uma forma simples e assertiva, após algumas pesquisas sobre o software aprendi que ele foi criado com base em linguagens web, tais como HTML 5, CSS e Javascript, sendo assim uma extensão leve e muito fácil de ser interpretada pelo navegador.
 Eu soube também que é uma ferramenta para análise e testes de acessibilidade, que tem como principal objetivo ajudar o desenvolvedor de aplicações Web a verificar e corrigir problemas de compatibilidade com softwares de leitores de tela, já que é simples de usar e contém grandes semelhanças com o comportamento de leitores de tela mais complexos.
 
 Testes: 
